@@ -7,7 +7,7 @@
 ---
 
 ## 👩‍💻 About Me
-- 🎓 BSc in Software Engineering (1st Year)
+- 🎓 BSc in Software Engineering (2nd Year)
 - 📍 Sri Lanka
 - 💡 Strong interest in programming and problem solving
 - 🚀 Actively building academic and personal projects
